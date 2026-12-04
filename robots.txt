@@ -1,0 +1,6 @@
+# Seul ce fichier, à la racine du domaine, est lu par les robots d'indexation.
+User-agent: *
+Allow: /
+Disallow: /Portfolio/competences/impression
+
+Sitemap: https://mohamed-ali-akir.github.io/Portfolio/sitemap-index.xml
